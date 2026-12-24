@@ -240,7 +240,7 @@ describe('the offline download', () => {
       expect(widths[widths.length - 1]).toBe('100%');
       expect(bar().hidden).toBe(true);
       expect(button().hidden).toBe(true);
-      expect(text()).toContain('on this device');
+      expect(text()).toContain('All 3 files are downloaded.');
       expect(section.el.querySelector<HTMLButtonElement>('.off-remove')!.hidden).toBe(false);
     });
 

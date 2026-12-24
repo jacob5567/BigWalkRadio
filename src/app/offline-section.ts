@@ -135,7 +135,7 @@ export class OfflineSection {
         this.summary.textContent = 'Downloading. You can close this and listen while it runs.';
         break;
       case 'stored':
-        this.summary.textContent = `All ${fileCount} files are on this device — ${formatBytes(total)}. The radio plays offline.`;
+        this.summary.textContent = `All ${fileCount} files are downloaded.`;
         break;
       case 'error':
         this.summary.textContent = '';

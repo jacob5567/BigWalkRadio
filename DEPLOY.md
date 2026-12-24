@@ -503,4 +503,4 @@ rsync -av music/ jacob@bigwalkradio.stream:/srv/bigwalkradio/media/music/
 ```
 
 Deploying a build whose presets name files the server doesn't have shows up as
-`N files not served` under the radio, and those channels play silence.
+`N files failed to load` under the radio, and those channels play silence.

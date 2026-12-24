@@ -236,7 +236,7 @@ export class RadioUI {
     const failed = this.radio.engine.failedTrackIds.size + this.radio.engine.missingSounds.size;
     this.diagnostics.textContent = failed === 0
       ? ''
-      : `${failed} file${failed === 1 ? '' : 's'} not served — check ./music and ./audio on the host.`;
+      : `${failed} file${failed === 1 ? '' : 's'} failed to load. The host needs to serve ./music and ./audio.`;
   }
 
   private announce(state: RadioState): void {
