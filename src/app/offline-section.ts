@@ -61,7 +61,7 @@ export class OfflineSection {
         + ' work completely offline!'),
       el('p', { class: 'off-warn' },
         el('b', { text: 'Install it to the home screen first. ' }),
-        'Then start this on wi-fi — it is a ',
+        'Then start this on wi-fi. It is a ',
         el('b', {}, formatBytes(store.totalBytes)), ' download.'),
       this.summary,
       this.action,

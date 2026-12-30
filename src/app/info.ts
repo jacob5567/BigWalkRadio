@@ -57,11 +57,10 @@ export class InfoPanel {
       section('REAL and GAME times',
         el('p', {},
           el('b', { text: 'REAL' }),
-          ' runs on your own clock: a 7:12am track goes on at 7:12am, and can run for hours.'),
+          ' runs in real time: a 7:12am track goes on at 7:12am, and can repeat for hours.'),
         el('p', {},
           el('b', { text: 'GAME' }),
-          ' collapses a whole day into 15 minutes, as it runs in the game, so you can rotate through'
-          + ' the whole soundtrack much more quickly.')),
+          ' plays a whole day in 15 minutes, as the radio works in the game.')),
 
       section('Installing it on a phone',
         el('p', { text: 'On the home screen it opens full screen, with its own icon.' }),
