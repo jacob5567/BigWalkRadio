@@ -4,7 +4,7 @@ import type { Settings, Station } from './types';
 
 export const DEFAULT_SETTINGS: Settings = {
   mode: 'real',
-  gameDayMinutes: 24,
+  gameDayMinutes: 15,
   compressTrackTimeline: false,
   volume: 0.8,
   lastChannel: 1,

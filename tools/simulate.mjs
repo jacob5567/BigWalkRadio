@@ -5,7 +5,7 @@
 //   npm run sim -- --at 7:12am       ...at a given time of day
 //   npm run sim -- --watch           live, updating every second
 //   npm run sim -- --ch 5            mark a channel as the one switched on
-//   npm run sim -- --game 24         a 24-real-minute broadcast day
+//   npm run sim -- --game 15         a 15-real-minute broadcast day
 //   npm run sim -- --day             the full day's handover grid
 import { existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -67,7 +67,7 @@ const stations = makeDefaultStations();
 const tracks = new Catalog().map;
 // The app resolves these over HTTP; here we just say whether the host has them.
 const missing = [...tracks.values()].filter((t) => !existsSync(join(root, t.src)));
-const gameMinutes = flag('game') === true ? 24 : Number(flag('game') ?? 0);
+const gameMinutes = flag('game') === true ? 15 : Number(flag('game') ?? 0);
 const clock = gameMinutes > 0 ? new CompressedClock(gameMinutes * 60_000) : new RealTimeClock();
 // Which position the switch is on, purely so the output marks it.
 const position = Number(flag('channel') ?? flag('ch') ?? 0);

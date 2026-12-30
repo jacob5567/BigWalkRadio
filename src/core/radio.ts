@@ -83,6 +83,9 @@ export class Radio {
   async init(): Promise<void> {
     const savedSettings = await getKV<Partial<Settings>>(KEY_SETTINGS);
     if (savedSettings) this.settings = { ...DEFAULT_SETTINGS, ...savedSettings };
+    // 24 was the old default, saved along with everything else and never
+    // chosen by the listener, so it moves to the current one.
+    if (this.settings.gameDayMinutes === 24) this.settings.gameDayMinutes = DEFAULT_SETTINGS.gameDayMinutes;
     this.clock = makeClock(this.settings.mode, this.settings.gameDayMinutes);
     this.ready = true;
     this.startTicking();

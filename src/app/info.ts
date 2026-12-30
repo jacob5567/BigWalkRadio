@@ -60,7 +60,7 @@ export class InfoPanel {
           ' runs on your own clock: a 7:12am track goes on at 7:12am, and can run for hours.'),
         el('p', {},
           el('b', { text: 'GAME' }),
-          ' collapses a whole day into 24 minutes, as it runs in the game, so you can rotate through'
+          ' collapses a whole day into 15 minutes, as it runs in the game, so you can rotate through'
           + ' the whole soundtrack much more quickly.')),
 
       section('Installing it on a phone',

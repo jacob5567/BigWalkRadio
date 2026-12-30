@@ -24,7 +24,7 @@ quickest way to check the schedule against the game:
 npm run sim                  # what all eight channels are playing right now
 npm run sim -- --at 7:12am   # at a given time of day
 npm run sim -- --ch 5        # sit the dial on a channel
-npm run sim -- --game 24     # a 24-real-minute broadcast day
+npm run sim -- --game 15     # a 15-real-minute broadcast day
 npm run sim -- --day         # every daypart, its window and loop count
 npm run sim -- --watch       # live
 ```
@@ -99,7 +99,7 @@ and closing the app doesn't pause anything.
 
 - **Real time** — one broadcast day per real day, anchored to local midnight.
   A track stamped `7:12am` goes on air at 7:12am.
-- **Game time** — a whole broadcast day in a few real minutes (24 by default),
+- **Game time** — a whole broadcast day in a few real minutes (15 by default),
   so the dayparts turn over quickly. The music still plays at normal speed; it
   is the schedule that accelerates. There's a setting to compress the track
   timeline as well, which chops the songs; it isn't on the face, and defaults

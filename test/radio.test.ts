@@ -379,8 +379,13 @@ describe('what the radio remembers', () => {
   it('runs the schedule faster in game mode', async () => {
     const radio = await open();
     radio.setMode('game');
-    radio.setGameDayMinutes(24);
-    expect(radio.snapshot().reading.timelineRate).toBeCloseTo(60, 6);
+    expect(radio.snapshot().reading.timelineRate).toBeCloseTo(96, 6);
+  });
+
+  it('moves a saved 24-minute day to the current default', async () => {
+    await setKV('settings', { gameDayMinutes: 24 });
+    const radio = await open();
+    expect(radio.getSettings().gameDayMinutes).toBe(15);
   });
 });
 
